@@ -10,8 +10,7 @@ from pytagimg.static import APP_NAME, DESCRIPTION, VERSION_STR
 
 @register_endpoint(
     description="run gui to tag images",
-    configs=[
-    ],
+    configs=[],
 )
 def run() -> None:
     pass
